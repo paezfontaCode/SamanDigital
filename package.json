@@ -1,0 +1,40 @@
+{
+  "name": "samandigital",
+  "version": "4.0.0",
+  "description": "SamanDigital - Sistema de Gestion: Taller y Venta de Telefonía",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "bootstrap:admin": "node scripts/bootstrap-admin.js",
+    "backup": "node scripts/backup.js",
+    "migrate": "node scripts/migrate.js",
+    "build:client": "cd client && npm install && npm run build",
+    "setup": "python setup.py"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "decimal.js": "^10.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "socket.io": "^4.7.5",
+    "uuid": "^9.0.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "allowScripts": {
+    "better-sqlite3@11.10.0": true
+  }
+}
